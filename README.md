@@ -1,9 +1,21 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Mr. Devansh Shah</h1>
+<h1 align="center">Hey I'm Devansh Shah</h1>
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+ 💡 <em>A little about me
+
+Just a guy who spends too much time on his laptop, gets curious about random things, and somehow turns that curiosity into side projects.
+
+I write code, break things, fix them (sometimes), and occasionally wonder if I should've chosen a less complicated hobby.
+
+Currently working with .NET & Angular, learning AI/ML, and figuring things out one project at a time.
+
+Outside the editor, I'm probably reading something, overthinking something, or planning something I may or may not finish.
+
+</em>
+
+</em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
